@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MA.GA.PA | Cocinas a Medida</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:'Montserrat',sans-serif;
+color:#333;
+background:#ffffff;
+}
+
+header{
+background-image:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),url('https://images.unsplash.com/photo-1556911220-bff31c812dba');
+background-size:cover;
+background-position:center;
+color:white;
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+font-size:52px;
+letter-spacing:3px;
+margin:0;
+}
+
+header p{
+font-size:20px;
+max-width:600px;
+margin-top:15px;
+}
+
+.hero-btn{
+margin-top:30px;
+padding:14px 28px;
+background:#d4a373;
+color:white;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+}
+
+nav{
+background:white;
+position:sticky;
+top:0;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:15px;
+border-bottom:1px solid #eee;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+}
+
+section{
+max-width:1100px;
+margin:auto;
+padding:80px 20px;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:32px;
+}
+
+.about{
+text-align:center;
+font-size:18px;
+line-height:1.6;
+max-width:800px;
+margin:auto;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+padding:30px;
+border-radius:15px;
+background:#fafafa;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+text-align:center;
+}
+
+.card h3{
+margin-top:10px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:12px;
+height:220px;
+object-fit:cover;
+}
+
+.cta{
+background:#f6f6f6;
+text-align:center;
+padding:60px 20px;
+border-radius:20px;
+}
+
+.cta h3{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.contact{
+text-align:center;
+font-size:18px;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px 20px;
+margin-top:60px;
+}
+
+@media(max-width:600px){
+header h1{font-size:36px}
+header p{font-size:18px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>MA.GA.PA</h1>
+<p>Muebles de cocina a medida · Calidad · Diseño · Buen precio</p>
+<a class="hero-btn" href="#contacto">Solicitar presupuesto</a>
+</header>
+
+<nav>
+<a href="#empresa">Empresa</a>
+<a href="#servicios">Servicios</a>
+<a href="#proyectos">Proyectos</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<section id="empresa">
+<h2>Empresa familiar</h2>
+<p class="about">
+En MA.GA.PA somos una pequeña empresa familiar especializada en el diseño y fabricación de muebles de cocina a medida. Cada proyecto se realiza de forma personalizada para adaptarnos al espacio, estilo y presupuesto de cada cliente.
+<br><br>
+Nuestro objetivo es crear cocinas funcionales, modernas y duraderas que se conviertan en el corazón del hogar.
+</p>
+</section>
+
+<section id="servicios">
+<h2>Nuestros servicios</h2>
+<div class="services">
+
+<div class="card">
+<h3>Diseño de cocinas</h3>
+<p>Planificamos tu cocina para aprovechar cada espacio y conseguir un diseño moderno y funcional.</p>
+</div>
+
+<div class="card">
+<h3>Muebles a medida</h3>
+<p>Fabricamos muebles personalizados adaptados a las dimensiones exactas de tu cocina.</p>
+</div>
+
+<div class="card">
+<h3>Montaje e instalación</h3>
+<p>Nos encargamos de instalar tu cocina con un acabado profesional y cuidado.</p>
+</div>
+
+</div>
+</section>
+
+<section id="proyectos">
+<h2>Algunos proyectos</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f">
+<img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae">
+<img src="https://images.unsplash.com/photo-1556912167-f556f1f39fdf">
+</div>
+</section>
+
+<section>
+<div class="cta">
+<h3>¿Pensando en renovar tu cocina?</h3>
+<p>Pide presupuesto sin compromiso y te ayudaremos a diseñar la cocina perfecta para tu hogar.</p>
+<a class="hero-btn" href="#contacto">Pedir presupuesto</a>
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<div class="contact">
+<p><strong>Teléfono:</strong> 000 000 000</p>
+<p><strong>Email:</strong> contacto@magapa.com</p>
+<p><strong>Zona de trabajo:</strong> Galicia</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 MA.GA.PA Cocinas | Muebles de cocina a medida</p>
+</footer>
+
+</body>
+</html>
